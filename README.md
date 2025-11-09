@@ -220,7 +220,7 @@ spec/
 
 ## Questions
 
-Pour toute question ou clarification, contactez : **yhanis@huntlab.tech**
+Pour toute question ou clarification, contactez : **yhanis@huntlab.fr**
 
 ---
 
