@@ -17,4 +17,3 @@ test:
 production:
   <<: *default
   database: climb_simulations_prod
-

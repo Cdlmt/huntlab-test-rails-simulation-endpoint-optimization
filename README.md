@@ -2,7 +2,7 @@
 
 ## Contexte
 
-Climb est une startup fintech qui construit un Espace Personnel permettant aux clients de créer des simulations financières personnalisées (réduction d'impôts, optimisation d'épargne, planification retraite). 
+Climb est une startup fintech qui construit un Espace Personnel permettant aux clients de créer des simulations financières personnalisées (réduction d'impôts, optimisation d'épargne, planification retraite).
 
 Un endpoint critique `POST /api/v1/simulations` permet de créer une simulation et déclenche une synchronisation avec le CRM Salesforce pour que les conseillers financiers puissent adapter leur suivi client.
 
@@ -85,6 +85,7 @@ Harmoniser les réponses d'erreur JSON :
 ## Livrables attendus
 
 1. **Code modifié/créé** :
+
    - `app/controllers/api/v1/simulations_controller.rb` (idempotency, erreurs propres, enqueue job)
    - `app/models/simulation.rb` (validations)
    - `app/services/simulation/compute.rb` (calcul extrait)
@@ -197,14 +198,14 @@ spec/
 
 ## Critères d'évaluation
 
-| Critère | Poids |
-|---------|-------|
-| Idempotency fonctionnelle | 20% |
-| Job asynchrone CRM + timeouts | 20% |
-| Résolution N+1 + index DB | 20% |
-| Extraction service + validations | 15% |
-| Tests RSpec (request + unit + mock) | 20% |
-| Qualité code + messages d'erreur | 5% |
+| Critère                             | Poids |
+| ----------------------------------- | ----- |
+| Idempotency fonctionnelle           | 20%   |
+| Job asynchrone CRM + timeouts       | 20%   |
+| Résolution N+1 + index DB           | 20%   |
+| Extraction service + validations    | 15%   |
+| Tests RSpec (request + unit + mock) | 20%   |
+| Qualité code + messages d'erreur    | 5%    |
 
 ## Temps estimé
 
@@ -224,4 +225,3 @@ Pour toute question ou clarification, contactez : **yhanis@huntlab.tech**
 ---
 
 **Bon courage ! 🚀**
-
